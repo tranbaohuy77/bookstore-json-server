@@ -1,0 +1,74 @@
+{
+  "books": [
+    {
+      "id": "0",
+      "name": "Nhà Giả Kim",
+      "author": "Paulo Coelho",
+      "category": "Văn học",
+      "price": 79000,
+      "image": "https://unsplash.com",
+      "featured": true,
+      "description": "Tiểu thuyết kinh điển kể về hành trình theo đuổi vận mệnh và lắng nghe tiếng gọi của trái tim."
+    },
+    {
+      "id": "1",
+      "name": "Đắc Nhân Tâm",
+      "author": "Dale Carnegie",
+      "category": "Kỹ năng sống",
+      "price": 86000,
+      "image": "https://unsplash.com",
+      "featured": true,
+      "description": "Nghệ thuật thu phục lòng người và giao tiếp hiệu quả trong công việc lẫn cuộc sống."
+    },
+    {
+      "id": "2",
+      "name": "Clean Code - Mã Sạch",
+      "author": "Robert C. Martin",
+      "category": "Công nghệ",
+      "price": 245000,
+      "image": "https://unsplash.com",
+      "featured": false,
+      "description": "Cuốn sách gối đầu giường giúp lập trình viên viết code rõ ràng, dễ bảo trì và chuyên nghiệp."
+    },
+    {
+      "id": "3",
+      "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
+      "author": "Rosie Nguyễn",
+      "category": "Kỹ năng sống",
+      "price": 90000,
+      "image": "https://unsplash.com",
+      "featured": false,
+      "description": "Những chia sẻ gần gũi truyền cảm hứng học tập, trải nghiệm và khám phá bản thân cho người trẻ."
+    }
+  ],
+  "promotions": [
+    {
+      "id": "0",
+      "name": "Tuần Lễ Sách Hay - Giảm 30%",
+      "image": "https://unsplash.com",
+      "featured": true,
+      "description": "Ưu đãi đặc biệt cho toàn bộ đầu sách kỹ năng và văn học kinh điển trong tháng này."
+    }
+  ],
+  "authors": [
+    {
+      "id": "0",
+      "name": "Nguyễn Nhật Ánh",
+      "role": "Nhà văn tiêu biểu",
+      "image": "https://unsplash.com",
+      "featured": true,
+      "description": "Tác giả của hàng loạt tác phẩm văn học tuổi thơ nổi tiếng được độc giả yêu mến."
+    }
+  ],
+  "comments": [
+    {
+      "id": "0",
+      "bookId": "0",
+      "rating": 5,
+      "comment": "Sách dịch mượt, nội dung rất ý nghĩa!",
+      "author": "Minh Anh",
+      "date": "2026-12-01T10:30:00.000Z"
+    }
+  ],
+  "orders": []
+}
