@@ -70,5 +70,13 @@
       "date": "2026-12-01T10:30:00.000Z"
     }
   ],
-  "orders": []
+  "orders": [],
+  "users": [
+    {
+      "id": "0",
+      "username": "huytb",
+      "password": "123",
+      "imageUrl": ""
+    }
 }
+
