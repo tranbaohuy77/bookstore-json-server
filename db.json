@@ -143,11 +143,11 @@
   "authors": [
     {
       "id": "0",
-      "name": "Nguyễn Nhật Ánh",
-      "role": "Nhà văn tiêu biểu",
-      "image": "https://unsplash.com",
+      "name": "J. K. Rowling",
+      "role": "Featured Authors",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl0nJoNSo8jeW_Iy8pGazvGeCND_IpMet4RS1E45l0Og&s=10",
       "featured": true,
-      "description": "Tác giả của hàng loạt tác phẩm văn học tuổi thơ nổi tiếng được độc giả yêu mến."
+      "description": "J. K. Rowling is a British author, philanthropist, film and television producer, and screenwriter."
     }
   ],
   "comments": [
