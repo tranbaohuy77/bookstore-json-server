@@ -2,33 +2,33 @@
   "books": [
     {
       "id": "0",
-      "name": "Nhà Giả Kim",
-      "author": "Paulo Coelho",
-      "category": "Văn học",
+      "name": "The Witch Finder (The Amos Walker Series #13)",
+      "author": "Loren D. Estleman",
+      "category": "Mystery",
       "price": 79000,
-      "image": "https://publicdomainlibrary.org/uploads/attachments/k4bs9bcb9oo5tr7gu6nffmzc-pdl-covers-wuthering-heights.full.webp",
-      "featured": true,
-      "description": "Tiểu thuyết kinh điển kể về hành trình theo đuổi vận mệnh và lắng nghe tiếng gọi của trái tim."
+      "image": "https://covers.openlibrary.org/b/id/287058-L.jpg",
+      "featured": false,
+      "description": "THERE ARE MORNINGS, just after dawn on unseasonably hot June days when every breath you draw is filtered through forty pounds of wet laundry, that you welcome the clear cold icicle of the telephone bell ringing."
     },
     {
       "id": "1",
-      "name": "Đắc Nhân Tâm",
-      "author": "Dale Carnegie",
-      "category": "Kỹ năng sống",
+      "name": "A stone of the heart",
+      "author": "Eugene McEldowney",
+      "category": "Mystery",
       "price": 86000,
-      "image": "https://publicdomainlibrary.org/uploads/attachments/h19ovmdye93a29xvnd83ihzu-0044-women-and-economics.full.jpg",
-      "featured": true,
-      "description": "Nghệ thuật thu phục lòng người và giao tiếp hiệu quả trong công việc lẫn cuộc sống."
+      "image": "https://covers.openlibrary.org/b/id/3809763-L.jpg",
+      "featured": false,
+      "description": "A moving, sometimes hilarious account of a family trying to hold itself together,A Stone of the Heart chronicles the dysfunction of a Queens, New York, Irish-Catholic family"
     },
     {
       "id": "2",
-      "name": "Clean Code - Mã Sạch",
-      "author": "Robert C. Martin",
-      "category": "Công nghệ",
+      "name": "Harry Potter",
+      "author": "J. K. Rowling",
+      "category": "Mystery",
       "price": 245000,
-      "image": "https://publicdomainlibrary.org/uploads/attachments/psnuqxxe8f4kcjmz6am97oyd-0055-winnie-the-pooh.full.jpg",
-      "featured": false,
-      "description": "Cuốn sách gối đầu giường giúp lập trình viên viết code rõ ràng, dễ bảo trì và chuyên nghiệp."
+      "image": "https://covers.openlibrary.org/b/id/15158675-L.jpg",
+      "featured": true,
+      "description": "HARRY POTTER has never even heard of Hogwarts when the LETTERS start dropping on the doormat at number four, Privet Drive."
     },
     {
       "id": "3",
