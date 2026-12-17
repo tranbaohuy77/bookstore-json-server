@@ -131,15 +131,7 @@
       "description": "The big ideas behind reliable, scalable, and maintainable systems, diving deep into databases, distributed systems, stream processing, and data models."
     }
   ],
-  "promotions": [
-    {
-      "id": "0",
-      "name": "Tuần Lễ Sách Hay - Giảm 30%",
-      "image": "https://unsplash.com",
-      "featured": true,
-      "description": "Ưu đãi đặc biệt cho toàn bộ đầu sách kỹ năng và văn học kinh điển trong tháng này."
-    }
-  ],
+  "promotions": [],
   "authors": [
     {
       "id": "0",
