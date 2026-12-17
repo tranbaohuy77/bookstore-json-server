@@ -30,15 +30,105 @@
       "featured": true,
       "description": "HARRY POTTER has never even heard of Hogwarts when the LETTERS start dropping on the doormat at number four, Privet Drive."
     },
-    {
+       {
       "id": "3",
-      "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
-      "author": "Rosie Nguyễn",
-      "category": "Kỹ năng sống",
-      "price": 90000,
-      "image": "https://unsplash.com",
+      "name": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Literature",
+      "price": 115000,
+      "image": "https://openlibrary.org",
       "featured": false,
-      "description": "Những chia sẻ gần gũi truyền cảm hứng học tập, trải nghiệm và khám phá bản thân cho người trẻ."
+      "description": "A mystical story about Santiago, an Andalusian shepherd boy who yearns to travel in search of a worldly treasure and discovers the true meaning of following one's personal legend."
+    },
+    {
+      "id": "4",
+      "name": "The Little Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "category": "Literature",
+      "price": 95000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "A poetic tale about a young prince who visits various planets in space, including Earth, addressing themes of loneliness, friendship, love, and loss."
+    },
+    {
+      "id": "5",
+      "name": "1984",
+      "author": "George Orwell",
+      "category": "Literature",
+      "price": 135000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "A dystopian social science fiction novel that examines the consequences of totalitarianism, mass surveillance, and repressive regimentation of people and behaviors."
+    },
+    {
+      "id": "6",
+      "name": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Literature",
+      "price": 145000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "A classic novel of modern American literature exploring racial injustice, moral growth, and compassion through the eyes of young Scout Finch."
+    },
+    {
+      "id": "7",
+      "name": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Life Skills",
+      "price": 185000,
+      "image": "https://openlibrary.org",
+      "featured": true,
+      "description": "An easy and proven way to build good habits and break bad ones, showing how tiny daily changes can lead to remarkable long-term results."
+    },
+    {
+      "id": "8",
+      "name": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "category": "Life Skills",
+      "price": 120000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "One of the most famous self-help books ever written, offering practical advice on communication, empathy, leadership, and building lasting relationships."
+    },
+    {
+      "id": "9",
+      "name": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "category": "Life Skills",
+      "price": 195000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "A principle-centered approach for solving personal and professional problems, focusing on proactivity, prioritization, and continuous self-renewal."
+    },
+    {
+      "id": "10",
+      "name": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "price": 320000,
+      "image": "https://openlibrary.org",
+      "featured": true,
+      "description": "A handbook of agile software craftsmanship that teaches developers how to write readable, maintainable, and clean code through practical principles and case studies."
+    },
+    {
+      "id": "11",
+      "name": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "category": "Technology",
+      "price": 350000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "A foundational guide for software engineers covering career development, architectural flexibility, debugging, and pragmatic coding practices."
+    },
+    {
+      "id": "12",
+      "name": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "category": "Technology",
+      "price": 410000,
+      "image": "https://openlibrary.org",
+      "featured": false,
+      "description": "The big ideas behind reliable, scalable, and maintainable systems, diving deep into databases, distributed systems, stream processing, and data models."
     }
   ],
   "promotions": [
